@@ -1,4 +1,6 @@
-Welcome to the CommandLineTools wiki!
+# Welcome to the CommandLineTools wiki!
+[[treecmd|Tree Command]]
+
 ## treecmd  
 ###Syntax:  
 [treecmd](http://home.arcor.de/Martin.Brunn/download/treecmd.zip) &lt;directory&gt; "a command with spaces"  
