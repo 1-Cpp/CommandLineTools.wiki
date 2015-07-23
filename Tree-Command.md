@@ -1,6 +1,6 @@
 
 # treecmd.exe  
-Syntax:   
+**Syntax:**   
 treecmd &lt;directory&gt; "a command with spaces"  
 Function:  
 walks down the directory tree and issues the command for every plain file found adding the file name to the end of the command.  
